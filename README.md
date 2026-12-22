@@ -104,7 +104,6 @@ Deep in LLM apps, agent workflows, and computer vision — mostly late at night,
 - Dec 18, 2026: pushed 1 commit to [wedanguwuh-bungadi/bungadi-ai-service](https://github.com/wedanguwuh-bungadi/bungadi-ai-service).
 - Dec 5, 2026: pushed 1 commit to [wedanguwuh-bungadi/bungadi-ai-service](https://github.com/wedanguwuh-bungadi/bungadi-ai-service).
 - Dec 2, 2026: created a branch in [wedanguwuh-bungadi/bungadi-ai-service](https://github.com/wedanguwuh-bungadi/bungadi-ai-service).
-- Nov 19, 2026: pushed 1 commit to [nafallauza/kedai-bungadi](https://github.com/nafallauza/kedai-bungadi).
 <!-- AUTO:ACTIVITY:END -->
 
 ---
